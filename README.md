@@ -1,0 +1,1 @@
+# gemelo-digital-simulador-de-amortiguaci-n
